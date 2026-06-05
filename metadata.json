@@ -1,0 +1,6 @@
+{
+  "name": "Nagar Paribahan",
+  "description": "Smart Public Transportation Management System for urban commuters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
